@@ -3,9 +3,9 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bulbul6295&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="GitHub stats" />
+  <img src="assets/stats.svg" height="150" alt="GitHub stats" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=bulbul6295&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false" height="150" alt="Top languages" />
+  <img src="assets/languages.svg" height="150" alt="Top languages" />
 </div>
 
 ###
@@ -49,19 +49,19 @@
 <div align="left">
 
 <a href="https://github.com/bulbul6295/fake-vgc-emulator">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bulbul6295&repo=fake-vgc-emulator&theme=dracula&hide_border=false" />
+  <img src="assets/fake-vgc-emulator.svg" alt="fake-vgc-emulator" />
 </a>
 
 <a href="https://github.com/bulbul6295/kernel-driver">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bulbul6295&repo=kernel-driver&theme=dracula&hide_border=false" />
+  <img src="assets/kernel-driver.svg" alt="kernel-driver" />
 </a>
 
 <a href="https://github.com/bulbul6295/Crackme-for-beginners">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bulbul6295&repo=Crackme-for-beginners&theme=dracula&hide_border=false" />
+  <img src="assets/Crackme-for-beginners.svg" alt="Crackme-for-beginners" />
 </a>
 
 <a href="https://github.com/bulbul6295/imgui-cheat-menu">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bulbul6295&repo=imgui-cheat-menu&theme=dracula&hide_border=false" />
+  <img src="assets/imgui-cheat-menu.svg" alt="imgui-cheat-menu" />
 </a>
 
 </div>
@@ -71,7 +71,7 @@
 <h3 align="left">GitHub Activity</h3>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bulbul6295&theme=dracula&hide_border=false" height="150" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=bulbul6295&theme=dracula&hide_border=false" height="150" alt="GitHub streak" />
 </div>
 
 ###
@@ -88,6 +88,6 @@
 
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/bulbul6295/bulbul6295/output/snake.svg" alt="Snake animation" />
+<img src="assets/snake.svg" alt="Snake animation" />
 
 ###
