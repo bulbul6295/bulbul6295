@@ -1,0 +1,75 @@
+name: Update profile graphics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 3 * * *'
+  push:
+    paths:
+      - '.github/workflows/profile-graphics.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-graphics
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate stats
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: 'username=bulbul6295&show_icons=true&theme=dracula'
+          path: assets/stats.svg
+          token: ${{ github.token }}
+      - name: Generate languages
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: 'username=bulbul6295&layout=compact&langs_count=6&theme=dracula'
+          path: assets/languages.svg
+          token: ${{ github.token }}
+      - name: Generate fake-vgc-emulator
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: 'username=bulbul6295&repo=fake-vgc-emulator&theme=dracula'
+          path: assets/fake-vgc-emulator.svg
+          token: ${{ github.token }}
+      - name: Generate kernel-driver
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: 'username=bulbul6295&repo=kernel-driver&theme=dracula'
+          path: assets/kernel-driver.svg
+          token: ${{ github.token }}
+      - name: Generate Crackme-for-beginners
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: 'username=bulbul6295&repo=Crackme-for-beginners&theme=dracula'
+          path: assets/Crackme-for-beginners.svg
+          token: ${{ github.token }}
+      - name: Generate imgui-cheat-menu
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: 'username=bulbul6295&repo=imgui-cheat-menu&theme=dracula'
+          path: assets/imgui-cheat-menu.svg
+          token: ${{ github.token }}
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: assets/snake.svg?palette=github-dark
+      - name: Commit graphics
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile graphics"
+            git push
+          fi
