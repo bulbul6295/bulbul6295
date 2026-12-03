@@ -8,7 +8,7 @@ import time
 
 USER = "bulbul6295"
 PROJECTS = ["fake-vgc-emulator","kernel-driver","Crackme-for-beginners","imgui-cheat-menu"]
-OUT = Path(__file__).resolve().parent.parent / "assets"
+OUT = Path(__file__).resolve().parent.parent / "assets" / "v2"
 
 def api(path):
     req = urllib.request.Request("https://api.github.com" + path, headers={
@@ -55,7 +55,7 @@ for name in PROJECTS:
     color = "#555555" if lang == "C" else "#f34b7d" if lang == "C++" else "#bd93f9"
     body = text(20,32,name,17,"#ff79c6",600) + text(20,60,desc) + f'<circle cx="25" cy="87" r="5" fill="{color}"/>' + text(37,91,lang) + text(300,91,"★ " + str(r["stargazers_count"]),13,"#8be9fd")
     cards[name+".svg"] = card(380,110,body)
-OUT.mkdir(exist_ok=True)
+OUT.mkdir(parents=True, exist_ok=True)
 for name, svg in cards.items():
     (OUT / name).write_text(svg, encoding="utf-8")
 print("Generated", len(cards), "cards from public API")

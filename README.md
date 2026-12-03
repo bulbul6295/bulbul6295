@@ -3,9 +3,9 @@
 ###
 
 <div align="center">
-  <img src="assets/stats.svg" height="150" alt="GitHub stats" />
+  <img src="assets/v2/stats.svg" height="150" alt="GitHub stats" />
 
-  <img src="assets/languages.svg" height="150" alt="Top languages" />
+  <img src="assets/v2/languages.svg" height="150" alt="Top languages" />
 </div>
 
 ###
@@ -49,19 +49,19 @@
 <div align="left">
 
 <a href="https://github.com/bulbul6295/fake-vgc-emulator">
-  <img src="assets/fake-vgc-emulator.svg" alt="fake-vgc-emulator" />
+  <img src="assets/v2/fake-vgc-emulator.svg" width="48%" alt="fake-vgc-emulator" />
 </a>
 
 <a href="https://github.com/bulbul6295/kernel-driver">
-  <img src="assets/kernel-driver.svg" alt="kernel-driver" />
+  <img src="assets/v2/kernel-driver.svg" width="48%" alt="kernel-driver" />
 </a>
 
 <a href="https://github.com/bulbul6295/Crackme-for-beginners">
-  <img src="assets/Crackme-for-beginners.svg" alt="Crackme-for-beginners" />
+  <img src="assets/v2/Crackme-for-beginners.svg" width="48%" alt="Crackme-for-beginners" />
 </a>
 
 <a href="https://github.com/bulbul6295/imgui-cheat-menu">
-  <img src="assets/imgui-cheat-menu.svg" alt="imgui-cheat-menu" />
+  <img src="assets/v2/imgui-cheat-menu.svg" width="48%" alt="imgui-cheat-menu" />
 </a>
 
 </div>
@@ -88,6 +88,6 @@
 
 <br clear="both">
 
-<img src="assets/snake.svg" alt="Snake animation" />
+<img src="assets/v2/snake.svg" alt="Snake animation" />
 
 ###
